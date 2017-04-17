@@ -5,7 +5,7 @@
 ********Dataset: Model is created to support a plethora of dataset. Collected dataset from different sources.********
 
 ********Beam Size (k=4):********
-
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%2011/Documentation/beam_size.png)
 Captions generated from the input data.
 
  Develop a web based question and answering system similar to that covered in class. b. Develop Q & A that is related to your project.
