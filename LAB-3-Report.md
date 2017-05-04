@@ -22,6 +22,8 @@ local host:
 
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%203/Documentation/2_super.png)
 
+USED THE MP4 FILE PROVIDED IN THE LAB TUTORIAL.
+
 Screenshots:
 INPUT
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%203/Documentation/Linear_input.png)
