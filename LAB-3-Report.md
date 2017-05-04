@@ -19,7 +19,9 @@ test Mean Squared Error = 0.25765408263051437
 From the above two results, it is shown that the values are accurate with the real-world data as there is minimal value difference between the training(95%) and test data(5%)
 
 local host:
+
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%203/Documentation/2_super.png)
+
 Screenshots:
 INPUT
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%203/Documentation/Linear_input.png)
@@ -46,8 +48,7 @@ Screenshots: K-MEANS INPUT
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%203/Documentation/kMeans_Input.png)
 
 K-MEANS OUTPUT:
-https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%203/Documentation/kMeans_output.png
-
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%203/Documentation/kMeans_output.png)
 
 PROBLEM: Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.
 IMPLEMENTATION:
