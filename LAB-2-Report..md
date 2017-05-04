@@ -1,5 +1,5 @@
 Created a Spark program with an interesting use case which performs a series of computation using MapReduce paradigm.
-
+lab 2 report pdf: [2 Report](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%202/Documentation/Lab%202%20Report.pdf)
 MAP REDUCE PROCESS:
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%202/Documentation/MapReduce_Process.png)
 
@@ -24,5 +24,3 @@ https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob
 OUTPUT DATA:
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%202/Documentation/Output1.PNG)
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%202/Documentation/Output2.PNG)
-
-SPARK CODE:
