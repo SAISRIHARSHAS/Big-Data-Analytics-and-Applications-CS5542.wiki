@@ -5,4 +5,4 @@ Answer:Created a repository called Big-Data-Analytics-and-Apps-Assignments-SP201
 
 3.ZenHub Tools
 Answer:
-(https://raw.githubusercontent.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/master/Lab%201/Documentation/Board.PNG)
+![](https://raw.githubusercontent.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/master/Lab%201/Documentation/Board.PNG)
