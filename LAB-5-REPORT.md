@@ -33,8 +33,6 @@ Web Application:
  MLAB:
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/mlab.png)
 
-HEROKU:
-![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/heroku.png)
 
 INTENT:
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/intents.png)
@@ -46,7 +44,6 @@ ENTITY:
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/entity.png)
 
 OUTPUT:
-![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/first_frame.png)
 
 ![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/2nd_frame.png)
 
