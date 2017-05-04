@@ -8,8 +8,30 @@ Input Dataset: Based on our project "to create awareness on climate change". For
 
 Note: Used Random Forest Model to classify the image.
 Key Descriptors:
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/key_descriptors.png)
 
-Client Application using Spark API
+kMeans Clustering:
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/kmeans.png)
+
+Histogram:
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/histogram.png)
+
+Random Forest Model (code):
+https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/random_forest_code.png
+
+Random Forest Model:
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/random_forest.png)
+
+Confusion Matrix:
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/confusion_matrix.png)
+
+Testing:
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/testing.png)
+
+Final Accuracy:
+![](https://github.com/SAISRIHARSHAS/Big-Data-Analytics-and-Applications-CS5542/blob/master/Lab%205/Documentation/spark_programming_screenshots/final_accuracy.png)
+
+**Client Application using Spark API**
 
 Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial.
 
